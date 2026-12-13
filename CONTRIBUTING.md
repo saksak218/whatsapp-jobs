@@ -2,7 +2,7 @@
 
 Thank you for your interest in improving NHS Jobs Alerts.
 
-Until a project license is confirmed, please discuss proposed changes through an issue and obtain permission before modifying or distributing code.
+Original project code is MIT-licensed. Discuss substantial changes through an issue first. Submit only code you have the right to contribute under the project license.
 
 ## Useful areas
 
