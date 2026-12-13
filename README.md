@@ -49,6 +49,11 @@ If permitted and needed, install the Playwright browser with `npx playwright ins
 | DISABLE_WHATSAPP_SENDS | Disable WhatsApp integration |
 | WHATSAPP_GROUP_JID | Authorised destination group, if enabling notifications |
 | WHATSAPP_AUTH_DIR | Private persistent directory for session data |
+| CRON_SECRET | Required for Vercel HTTP cron endpoint; set a strong random secret before deployment |
+
+## Vercel cron security
+
+Set a strong random CRON_SECRET in the deployment environment before deploying this version. Vercel cron requests and authorised manual requests must include the Authorization: Bearer header. Requests without a configured secret are rejected. The standalone Node.js scheduler is unaffected. Do not put the secret in source code or logs.
 
 ## Notification safety
 
@@ -62,6 +67,6 @@ Run `npm run test:matching` for matching and parser regression checks and `npm r
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for proposed contribution procedures and [SECURITY.md](SECURITY.md) for responsible reporting.
 
-## License status
+## License
 
-The repository is publicly visible but does not currently declare an open-source license. Public visibility alone does not grant reuse rights. A license will require confirmation of the relevant copyright and third-party rights. Do not assume permission to redistribute or modify the code.
+Original project code is licensed under the [MIT License](LICENSE). Third-party dependencies and externally sourced material retain their respective licenses and terms. This license does not grant rights to scrape third-party sites or use their trademarks or data.

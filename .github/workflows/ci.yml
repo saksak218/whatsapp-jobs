@@ -27,4 +27,5 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run test:matching
+      - run: npm run test:cron-auth
       - run: npm run build

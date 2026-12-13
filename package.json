@@ -2,6 +2,7 @@
   "name": "nhs-jobs-alerts",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "tsx src/index.ts",
@@ -9,6 +10,7 @@
     "start": "node dist/index.js",
     "scrape:test": "tsx src/scripts/testScrapers.ts",
     "test:matching": "tsx src/scripts/testMatching.ts",
+    "test:cron-auth": "tsx src/scripts/testCronAuth.ts",
     "diagnose": "tsx src/scripts/diagnose.ts",
     "status": "tsx src/scripts/status.ts",
     "pending:prune": "tsx src/scripts/prunePending.ts",
